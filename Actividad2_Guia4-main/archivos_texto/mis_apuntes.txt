@@ -1,0 +1,2 @@
+Hola!
+Este es el contenido del archivo de texto "mis_apuntes.txt" que carga tu aplicación!
